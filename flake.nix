@@ -5,7 +5,7 @@
     crane.url = "github:ipetkov/crane";
   };
   outputs = { nixpkgs, flake-utils, crane, ... }:
-    flake-utils.lib.eachSystem [ "x86_64-linux" ] (system:
+    flake-utils.lib.eachSystem [ "x86_64-linux" "aarch64-darwin" ] (system:
       let
         lib = nixpkgs.lib;
         pkgs = import nixpkgs { inherit system; };
